@@ -1,1 +1,1 @@
-1. Fix function "add"
+1. Fix function "subt"

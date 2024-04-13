@@ -1,1 +1,1 @@
-Use the equation 0 < sqrt(x) < a - b * x < x + 1 to find solutions.
+Find solutions only in the range of $`\frac{a-1}{b+1} \le x\le \frac{-1-2ab-\sqrt{1+4ab}}{-2b^{2}}`$.

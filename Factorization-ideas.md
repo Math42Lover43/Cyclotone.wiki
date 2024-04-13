@@ -1,0 +1,1 @@
+Use the equation 0 < sqrt(x) < a - b * x < x + 1 to find solutions.

@@ -1,1 +1,1 @@
-Find solutions only in the range of $`\frac{a-1}{b+1} \le x\le \frac{-1-2ab-\sqrt{1+4ab}}{-2b^{2}}`$ where $`a = \frac{\phi_{n} - 1}{n}`$ and $`b = n`$.
+Find solutions only in the range of $`\frac{a-1}{n+1} \le x\le \frac{-1-2\phi_{n} + 2-\sqrt{1+4\phi_{n} - 4}}{-2n^{2}}`$ where $`a = \frac{\phi_{n} - 1}{n}`$.

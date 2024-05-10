@@ -6,4 +6,4 @@ $`a^{2} - 2\phi_{n}x - 2x + n^{2}x^{2}`$ is a perfect square
 
 where $`a = \frac{\phi_{n} - 1}{n}`$.
 
-Find factors by solving $` -\left(nt+1\right)x + \left(a - t\right) = 0`$
+Find factors by solving $` -\left(nt+1\right)x + \left(a - t\right) = 0`$ ($`x=\frac{a-t}{nt+1}`$)
